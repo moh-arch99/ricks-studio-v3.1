@@ -1,0 +1,32 @@
+{
+  "name": "animated-shorts-kit",
+  "private": true,
+  "scripts": {
+    "studio": "node studio.mjs studio 02_clock",
+    "still": "node studio.mjs still 02_clock --frame 86 --look lite",
+    "preview": "node studio.mjs preview 02_clock --look lite",
+    "gates": "node studio.mjs check 02_clock",
+    "still:full": "node studio.mjs still 02_clock --frame 86",
+    "preview:full": "node studio.mjs preview 02_clock",
+    "check": "node studio.mjs check 02_clock"
+  },
+  "dependencies": {
+    "@fontsource/archivo-black": "^5.3.0",
+    "@react-three/fiber": "^8.18.0",
+    "@react-three/postprocessing": "^2.19.1",
+    "@remotion/cli": "^4.0.545",
+    "@remotion/three": "^4.0.545",
+    "postprocessing": "^6.39.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.545",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

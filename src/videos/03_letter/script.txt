@@ -1,0 +1,3 @@
+[bench] The clockmaker listens for the next tick of the brass clock.
+[letter] A sealed letter slides across the workbench.
+[startle] His eyes widen. He flinches and stares at the red wax seal.

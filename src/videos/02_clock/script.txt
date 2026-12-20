@@ -1,0 +1,4 @@
+[hook] At noon, the clock ran backwards.
+[watch] The watchmaker knew exactly why.
+[rewind] He'd put the gears in backwards.
+[payoff] Now his lunch break lasted forever.
